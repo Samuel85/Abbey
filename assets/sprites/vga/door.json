@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "image": "door.png",
+    "size": { "w": 24, "h": 40 },
+    "graphics_set": "vga",
+    "palette_file": "../../palettes/palettes_vga.json",
+    "transparent_index": 255,
+    "mirrorable": true,
+    "origin": "top-left: the game positions the top-left corner of the frame; frames are not bottom-aligned",
+    "note": "mirrored depending on the door orientation (Puerta.cpp, despOrientacion[...][7])"
+  },
+  "frames": {
+    "door": { "frame": { "x": 0, "y": 0, "w": 24, "h": 40 }, "source_offset": 69708 }
+  }
+}

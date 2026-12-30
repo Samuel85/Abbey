@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "image": "monk_heads.png",
+    "size": { "w": 293, "h": 10 },
+    "graphics_set": "vga",
+    "palette_file": "../../palettes/palettes_vga.json",
+    "transparent_index": 255,
+    "mirrorable": true,
+    "origin": "top-left: the game positions the top-left corner of the frame; frames are not bottom-aligned",
+    "note": "<monk>_front is used with the walk_front body frames, <monk>_back with walk_back (Monje::calculaFotograma)"
+  },
+  "frames": {
+    "severino_front": { "frame": { "x": 0, "y": 0, "w": 20, "h": 10 }, "source_offset": 66908 },
+    "severino_back": { "frame": { "x": 21, "y": 0, "w": 20, "h": 10 }, "source_offset": 67108 },
+    "abbot_front": { "frame": { "x": 42, "y": 0, "w": 20, "h": 10 }, "source_offset": 67308 },
+    "abbot_back": { "frame": { "x": 63, "y": 0, "w": 20, "h": 10 }, "source_offset": 67508 },
+    "malaquias_front": { "frame": { "x": 84, "y": 0, "w": 20, "h": 10 }, "source_offset": 67708 },
+    "malaquias_back": { "frame": { "x": 105, "y": 0, "w": 20, "h": 10 }, "source_offset": 67908 },
+    "berengario_front": { "frame": { "x": 126, "y": 0, "w": 20, "h": 10 }, "source_offset": 68108 },
+    "berengario_back": { "frame": { "x": 147, "y": 0, "w": 20, "h": 10 }, "source_offset": 68308 },
+    "bernardo_front": { "frame": { "x": 168, "y": 0, "w": 20, "h": 10 }, "source_offset": 68508 },
+    "bernardo_back": { "frame": { "x": 189, "y": 0, "w": 20, "h": 10 }, "source_offset": 68708 },
+    "jorge_front": { "frame": { "x": 210, "y": 0, "w": 20, "h": 10 }, "source_offset": 68908 },
+    "jorge_back": { "frame": { "x": 231, "y": 0, "w": 20, "h": 10 }, "source_offset": 69108 },
+    "berengario_hooded_front": { "frame": { "x": 252, "y": 0, "w": 20, "h": 10 }, "source_offset": 69308 },
+    "berengario_hooded_back": { "frame": { "x": 273, "y": 0, "w": 20, "h": 10 }, "source_offset": 69508 }
+  }
+}
